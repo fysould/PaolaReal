@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movimentação de Estoque - Controle de Estoque</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="header">
+        <h1>Sistema de Controle de Estoque</h1>
+    </div>
+    
+    <div class="container">
+        <div class="form-container">
+            <h2>Movimentação de Estoque</h2>
+            <form>
+                <div class="form-group">
+                    <label for="tipoMovimentacao">Tipo de Movimentação</label>
+                    <select id="tipoMovimentacao" name="tipoMovimentacao" required>
+                        <option value="">Selecione o tipo</option>
+                        <option value="entrada">Entrada</option>
+                        <option value="saida">Saída</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="produto">Produto</label>
+                    <select id="produto" name="produto" required>
+                        <option value="">Selecione um produto</option>
+                        <option value="produto1">Produto 1</option>
+                        <option value="produto2">Produto 2</option>
+                        <option value="produto3">Produto 3</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="quantidade">Quantidade</label>
+                    <input type="number" id="quantidade" name="quantidade" min="1" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="data">Data</label>
+                    <input type="date" id="data" name="data" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="motivo">Motivo</label>
+                    <textarea id="motivo" name="motivo" rows="4"></textarea>
+                </div>
+                
+                <div class="button-group">
+                    <button type="submit" class="btn btn-success">Registrar Movimentação</button>
+                    <a href="home.html" class="btn btn-secondary">Voltar</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
